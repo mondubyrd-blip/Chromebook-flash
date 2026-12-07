@@ -1,0 +1,6 @@
+{
+  "name": "FlashForge Pro - Chromebook & USB ISO Flashing Utility",
+  "description": "Offline-capable USB ISO flashing utility with checksum verification, write protection, and automated ISO assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
